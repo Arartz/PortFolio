@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  /* Palette - Ultra Clean */
+  --bg-color: #030303;
+  /* Almost black, softer than pure black */
+  --txt-primary: #f0f0f0;
+  /* Off-white for softened contrast */
+  --txt-secondary: #888888;
+  /* Muted grey for supporting text */
+  --accent: #e0e0e0;
+  /* Silver/White accent - monochrome premium feel */
+  --accent-subtle: #333333;
+
+  /* Spacing */
+  --spacing-section: 120px;
+
+  /* Glass - refined */
+  --glass-bg: rgba(20, 20, 20, 0.4);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.03);
+  --glass-blur: 20px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body,
+html {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  font-family: 'Inter', sans-serif;
+  color: var(--txt-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--txt-primary);
+  font-weight: 500;
+  /* Lighter weight for premium feel */
+  letter-spacing: -0.03em;
+  /* Tighter tracking for headings */
+}
+
+h1 {
+  font-size: 4.5rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--txt-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+p {
+  color: var(--txt-secondary);
+  font-weight: 300;
+  font-size: 1.1rem;
+}
+
+a {
+  color: var(--txt-primary);
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+/* Utilities */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: var(--glass-border);
+  border-radius: 4px;
+  /* Sharper corners for modern look */
+}
+
+.uppercase-label {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--txt-secondary);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
